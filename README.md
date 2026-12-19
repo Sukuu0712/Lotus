@@ -1,6 +1,6 @@
 # Lotus Point-Lines
 
-A 3D lotus pond drawn only with points and thin lines in raw WebGL. No libraries, no build step: the whole thing is one self-contained HTML file.
+A 3D lotus pond drawn only with points and thin lines in raw WebGL. No libraries, no build step: the whole thing is one self-contained `index.html`.
 
 **Scene:** 5 open lotuses, 1 nodding lotus on a tall bristly stem, and 3 lily pads.
 
@@ -20,7 +20,7 @@ python -m http.server 8000
 
 ## Publish on GitHub Pages
 
-1. Push `index.html` and `README.md` to the root of your repo.
+1. Put `index.html` and `README.md` in the root of the repo.
 2. Go to **Settings → Pages**.
 3. Source: **Deploy from a branch**, branch `main`, folder `/ (root)`.
 4. Open `https://<username>.github.io/<repo>/` after a minute or two.
